@@ -18,7 +18,9 @@ python app.py
 
 
 ## 3) Test with curl
-g
+curl -X POST http://localhost:5000/chat \
+-H "Content-Type: application/json" \
+-d '{"message":"Write a haiku about Flask."}'
 
 
 ## 4) Postman
@@ -35,4 +37,4 @@ g
 ## Notes
 - Change the model by setting `OPENAI_MODEL` in `.env`.
 - Add auth to your Flask app before exposing it publicly.
-- Handle rate limits and retries for production use
+- Handle rate limits and retries for production use.
